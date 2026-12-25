@@ -1,0 +1,11 @@
+# Los datos son de la competición: no se suben
+datos/
+*.csv
+# Trabajo local
+run.log
+construir.py
+salidas.py
+_*.txt
+__pycache__/
+.ipynb_checkpoints/
+ejecutar.py
